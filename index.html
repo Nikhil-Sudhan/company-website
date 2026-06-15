@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Loft Lab</title>
+  <link rel="icon" type="image/png" href="Public/logo.png" />
+  <link rel="shortcut icon" href="Public/logo.png" />
+  <link rel="apple-touch-icon" href="Public/logo.png" />
+  <link rel="stylesheet" href="https://use.typekit.net/mfg1buh.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Global fixed nav ── -->
+  <header class="global-nav" id="global-nav">
+    <a href="index.html" class="global-nav-logo">
+      <img src="Public/logo.png" alt="The Loft Lab" id="nav-logo-img"
+           data-logo-dark="Public/logo.png" data-logo-light="Public/greyscale.png" />
+    </a>
+    <nav class="global-nav-links" aria-label="Main">
+      <a href="#home"    class="global-nav-link is-active">Home</a>
+      <a href="systems.html" class="global-nav-link">Systems</a>
+      <a href="capabilities.html" class="global-nav-link">Capabilities</a>
+      <a href="update.html" class="global-nav-link">Updates</a>
+      <a href="about.html" class="global-nav-link">Company</a>
+      <a href="contact.html" class="global-nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ── 01 Hero ── -->
+  <div class="hero-wrapper" id="home">
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-title">THE LOFT LAB</h1>
+        <img src="Public/logo.png" alt="" class="hero-logo" aria-hidden="true" />
+      </div>
+      <footer class="hero-footer">
+        <p class="hero-est">[ EST. 2026 ]</p>
+        <p class="hero-tags">Aerospace &nbsp;·&nbsp; Defense &nbsp;·&nbsp; Domestic Production</p>
+      </footer>
+    </section>
+  </div>
+
+  <!-- ── 02 Brand statement ── -->
+  <div class="brand-statement-wrapper">
+    <section class="brand-statement section--light">
+      <div class="brand-statement-top">
+        <h2 class="brand-statement-name">Hardware has limits. Software defines capability.</h2>
+        <!-- <p class="brand-statement-desc">Building autonomous aerospace and defense systems from the ground up. Lean, domestically produced, and engineered for the next generation of unmanned operations.</p> -->
+      </div>
+      <!-- <div class="brand-statement-bottom">
+        <span>© The Loft Lab</span>
+        <span>Aerospace &amp; Defense</span>
+        <span>2026</span>
+      </div> -->
+    </section>
+  </div>
+
+
+
+  <!-- ── 03 Products ── -->
+  <section class="products-scroll" id="systems" aria-label="Product systems">
+    <div class="products-sticky">
+      <header class="products-header">
+        
+        <h2 class="products-header-title">Systems</h2>
+      </header>
+
+      <div class="products-list">
+      <article class="product-card" data-product="pluto" data-href="Products/pluto.html">
+        <div class="product-row">
+          <span class="product-num">01</span>
+          <div class="product-thumb" aria-hidden="true">
+            <img src="Public/pluto_square.png" alt="" />
+          </div>
+          <div class="product-body">
+            <span class="product-category">Autonomous Systems</span>
+            <h3 class="product-name">Pluto</h3>
+          </div>
+          <div class="product-right">
+            <span class="product-tag">[Software]</span>
+            <a href="Products/pluto.html" class="product-arrow-link" aria-label="View Pluto">↗</a>
+          </div>
+        </div>
+        <div class="product-extra">
+          <div class="product-extra-inner">
+            <div class="product-extra-text">
+              <p class="product-stage-line"><span>Stage</span> Pilot Program</p>
+              <div class="product-desc">
+                <p>Software defined aerial operating system engineered for mission execution, adaptive flight intelligence, and real-time tactical coordination.</p>
+                <p>Optimized for multi-agent drone swarm control, collaborative navigation, and software-defined unmanned operations.</p>
+              </div>
+              <p class="product-tags">Swarm Coordination &bull; Autonomous Control</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-product="sova" data-href="Products/sova.html">
+        <div class="product-row">
+          <span class="product-num">02</span>
+          <div class="product-thumb" aria-hidden="true">
+            <img src="Public/sova_square.png" alt="" />
+          </div>
+          <div class="product-body">
+            <span class="product-category">Ground Systems</span>
+            <h3 class="product-name">Sova</h3>
+          </div>
+          <div class="product-right">
+            <span class="product-tag">[GCS]</span>
+            <a href="Products/sova.html" class="product-arrow-link" aria-label="View Sova">↗</a>
+          </div>
+        </div>
+        <div class="product-extra">
+          <div class="product-extra-inner">
+            <div class="product-extra-text">
+              <p class="product-stage-line"><span>Stage</span> Prototype</p>
+              <div class="product-desc">
+                <p>Portable battlefield command interface developed for real-time UAV operations, mission visualization, and rapid tactical deployment.</p>
+                <p>Designed to coordinate aerial assets, monitor live telemetry, and manage autonomous mission environments from a unified control system.</p>
+                <p>SOVA serves as the primary hardware interface for the PLUTO autonomous command software.</p>
+              </div>
+              <p class="product-tags">Command &bull; Control &bull; Coordination</p>
+            </div>
+          </div>
+        </div>
+      </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── 03b Mission statement ── -->
+  <div class="mission-wrapper">
+    <section class="mission" aria-label="Mission">
+      <!-- <p class="type-label mission-label">Our Position</p> -->
+      <h2 class="mission-statement">Advanced defense<br>shouldn't take a decade<br><span>or a billion dollars.</span></h2>
+      <p class="mission-sub">We build autonomous aerospace systems lean and domestically compressing the gap between concept and capability for the next battlefield.</p>
+    </section>
+  </div>
+
+
+  <!-- ── 04 Work with us ── -->
+  <div class="cta-wrapper">
+    <section class="cta-section" id="contact" aria-label="Work with us">
+      <p class="cta-label">Work With Us</p>
+      <h2 class="cta-heading">Be Part of<br>What's Next.</h2>
+      <p class="cta-sub">Open to conversations with partners, investors, and future teammates.</p>
+      <div class="cta-actions">
+        <a href="contact.html" class="cta-btn">Get in Touch</a>
+        <a href="about.html" class="cta-learn">Learn More →</a>
+      </div>
+      <!-- <p class="cta-contact">
+        <a href="mailto:contact@theloftlab.in">contact@theloftlab.in</a>
+        <span aria-hidden="true">·</span>
+        <a href="tel:+917530092811">+91 75300 92811</a>
+      </p> -->
+    </section>
+  </div>
+
+  <!-- ── 05 Footer ── -->
+  <footer class="site-footer">
+    <div class="site-footer-top">
+      <div class="site-footer-brand">
+        <img src="Public/logo.png" alt="The Loft Lab" class="site-footer-logo" />
+        <p class="site-footer-desc">Aerospace and defense systems engineered for autonomous operations, tactical deployment, and next-generation unmanned platforms.</p>
+        <span class="site-footer-status">Currently In Development</span>
+      </div>
+      <nav class="site-footer-nav" aria-label="Footer navigation">
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="capabilities.html">Capabilities</a></li>
+            <li><a href="update.html">Updates</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Systems</h4>
+          <ul>
+            <li><a href="systems.html">All Systems</a></li>
+            <li><a href="Products/pluto.html">Pluto</a></li>
+            <li><a href="Products/sova.html">Sova</a></li>
+          </ul>
+        </div>
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Connect</h4>
+          <ul>
+            <li><a href="mailto:contact@theloftlab.in">Email</a></li>
+            <li><a href="https://www.linkedin.com/company/theloftlab">LinkedIn</a></li>
+            <li><a href="https://x.com/the_loft_lab">X / Twitter</a></li>
+            <li><a href="https://www.instagram.com/the_loft_lab_/">Instagram</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="site-footer-bottom">
+      <span>© 2026 The Loft Lab</span>
+      <span>Aerospace &amp; Defense</span>
+      <span>All rights reserved</span>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="nav.js"></script>
+</body>
+</html>

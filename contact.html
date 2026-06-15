@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact</title>
+  <link rel="icon" type="image/png" href="Public/logo.png" />
+  <link rel="shortcut icon" href="Public/logo.png" />
+  <link rel="apple-touch-icon" href="Public/logo.png" />
+  <link rel="stylesheet" href="https://use.typekit.net/mfg1buh.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="contact">
+
+  <header class="global-nav" id="global-nav">
+    <a href="index.html" class="global-nav-logo">
+      <img src="Public/logo.png" alt="The Loft Lab" id="nav-logo-img"
+           data-logo-dark="Public/logo.png" data-logo-light="Public/greyscale.png" />
+    </a>
+    <nav class="global-nav-links" aria-label="Main">
+      <a href="index.html" class="global-nav-link">Home</a>
+      <a href="systems.html" class="global-nav-link">Systems</a>
+      <a href="capabilities.html" class="global-nav-link">Capabilities</a>
+      <a href="update.html" class="global-nav-link">Updates</a>
+      <a href="about.html" class="global-nav-link">Company</a>
+      <a href="contact.html" class="global-nav-link is-active">Contact</a>
+    </nav>
+  </header>
+
+  <main class="subpage">
+    <section class="subpage-hero">
+      <p class="subpage-label">Contact</p>
+      <h1 class="subpage-title">Let's Talk</h1>
+      <p class="subpage-lead">Open to conversations with partners, investors, and future teammates. Send a note and we'll get back to you.</p>
+    </section>
+
+    <div class="contact-body">
+      <div class="contact-form-embed">
+        <iframe data-tally-src="https://tally.so/embed/rjqv6N?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+                loading="lazy"
+                width="100%"
+                height="600"
+                frameborder="0"
+                marginheight="0"
+                marginwidth="0"
+                title="Contact form"></iframe>
+        <p class="contact-note">Do not include sensitive or classified information. This form is for general inquiries only.</p>
+      </div>
+
+      <aside class="contact-aside">
+        <div class="contact-aside-block">
+          <p class="contact-aside-block-title">Email</p>
+          <a href="mailto:contact@theloftlab.in">contact@theloftlab.in</a>
+        </div>
+        <div class="contact-aside-block">
+          <p class="contact-aside-block-title">Phone</p>
+          <a href="tel:+917530092811">+91 75300 92811</a>
+        </div>
+        <div class="contact-aside-block">
+          <p class="contact-aside-block-title">Based In</p>
+          <p>Bangalore · India</p>
+        </div>
+        <div class="contact-aside-block">
+          <p class="contact-aside-block-title">Status</p>
+          <p>Currently in development. Open to partners, investors, and future teammates.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-top">
+      <div class="site-footer-brand">
+        <img src="Public/logo.png" alt="The Loft Lab" class="site-footer-logo" />
+        <p class="site-footer-desc">Aerospace and defense systems engineered for autonomous operations, tactical deployment, and next-generation unmanned platforms.</p>
+        <span class="site-footer-status">Currently In Development</span>
+      </div>
+      <nav class="site-footer-nav" aria-label="Footer navigation">
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="capabilities.html">Capabilities</a></li>
+            <li><a href="update.html">Updates</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Systems</h4>
+          <ul>
+            <li><a href="systems.html">All Systems</a></li>
+            <li><a href="Products/pluto.html">Pluto</a></li>
+            <li><a href="Products/sova.html">Sova</a></li>
+          </ul>
+        </div>
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Connect</h4>
+          <ul>
+            <li><a href="mailto:contact@theloftlab.in">Email</a></li>
+            <li><a href="https://www.linkedin.com/company/theloftlab">LinkedIn</a></li>
+            <li><a href="https://x.com/the_loft_lab">X / Twitter</a></li>
+            <li><a href="https://www.instagram.com/the_loft_lab_/">Instagram</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="site-footer-bottom">
+      <span>© 2026 The Loft Lab</span>
+      <span>Aerospace &amp; Defense</span>
+      <span>All rights reserved</span>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+  <script>
+    // Load the Tally embed script to render the contact form iframe.
+    (function (d, w) {
+      function loadEmbeds() {
+        if (typeof Tally !== "undefined") {
+          Tally.loadEmbeds();
+          return;
+        }
+        d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function (iframe) {
+          iframe.src = iframe.dataset.tallySrc;
+        });
+      }
+      if (typeof Tally !== "undefined") {
+        loadEmbeds();
+      } else if (d.querySelector('script[src="' + w + '"]') == null) {
+        const script = d.createElement("script");
+        script.src = w;
+        script.onload = loadEmbeds;
+        script.onerror = loadEmbeds;
+        d.body.appendChild(script);
+      }
+    })(document, "https://tally.so/widgets/embed.js");
+  </script>
+</body>
+</html>
