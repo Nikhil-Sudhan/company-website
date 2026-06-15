@@ -10,6 +10,58 @@
 
   const navLogo = document.getElementById("nav-logo-img");
 
+  const navToggle = document.getElementById("nav-toggle");
+
+  const navLinksEl = document.getElementById("global-nav-links");
+
+  if (navToggle && navLinksEl) {
+
+    navToggle.addEventListener("click", function () {
+
+      const isOpen = navLinksEl.classList.toggle("is-open");
+
+      navToggle.classList.toggle("is-active", isOpen);
+
+      navToggle.setAttribute("aria-expanded", String(isOpen));
+
+      document.body.classList.toggle("nav-open", isOpen);
+
+    });
+
+    navLinksEl.querySelectorAll("a").forEach(function (link) {
+
+      link.addEventListener("click", function () {
+
+        navLinksEl.classList.remove("is-open");
+
+        navToggle.classList.remove("is-active");
+
+        navToggle.setAttribute("aria-expanded", "false");
+
+        document.body.classList.remove("nav-open");
+
+      });
+
+    });
+
+    window.addEventListener("resize", function () {
+
+      if (window.innerWidth > 640) {
+
+        navLinksEl.classList.remove("is-open");
+
+        navToggle.classList.remove("is-active");
+
+        navToggle.setAttribute("aria-expanded", "false");
+
+        document.body.classList.remove("nav-open");
+
+      }
+
+    });
+
+  }
+
   const page = document.body.getAttribute("data-page");
 
   const isHome = !page;

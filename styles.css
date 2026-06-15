@@ -142,6 +142,44 @@ p {
   background: rgba(0, 0, 0, 0.06);
 }
 
+/* ─── Mobile nav toggle ───────────────────────────── */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 110;
+}
+
+.nav-toggle-bar {
+  display: block;
+  width: 1.35rem;
+  height: 2px;
+  background: var(--nav-text-active);
+  transition: transform 0.25s, opacity 0.25s;
+}
+
+.nav-toggle.is-active .nav-toggle-bar:nth-child(1) {
+  transform: translateY(6.5px) rotate(45deg);
+}
+.nav-toggle.is-active .nav-toggle-bar:nth-child(2) {
+  opacity: 0;
+}
+.nav-toggle.is-active .nav-toggle-bar:nth-child(3) {
+  transform: translateY(-6.5px) rotate(-45deg);
+}
+
+/* menu panel is always dark, so keep the close icon light regardless of nav theme */
+.nav-toggle.is-active .nav-toggle-bar {
+  background: #fff;
+}
+
 /* ─── Hero ────────────────────────────────────────── */
 .hero-wrapper {
   position: relative;
@@ -994,9 +1032,54 @@ p {
 @media (max-width: 640px) {
   .global-nav { padding: 0 1.25rem; }
 
+  .nav-toggle { display: flex; }
+
+  .global-nav-links {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100vh;
+    height: 100dvh;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    padding: calc(3.25rem + 1rem) 1.5rem 1.5rem;
+    background: var(--bg-raised);
+    border-top: 1px solid var(--border);
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    visibility: hidden;
+    overflow-y: auto;
+  }
+
+  .global-nav-links.is-open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .global-nav-link {
+    width: 100%;
+    height: auto;
+    padding: 1.1rem 0;
+    font-size: 0.95rem;
+    letter-spacing: 0.12em;
+    color: var(--text);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .global-nav-link.is-active {
+    color: var(--accent);
+    background: none;
+  }
+
+  body.nav-open { overflow: hidden; }
+
   .hero-content { padding: 0 1.5rem 0 1.5rem; }
   .hero-title { font-size: clamp(1.5rem, 7vw, 2.25rem); white-space: normal; }
   .hero-footer { padding: 0 1.5rem 2rem; }
+  .hero-logo { height: 72px; }
 
   .brand-statement { padding: 3rem 1.5rem; gap: 2rem; }
   .brand-statement-top { grid-template-columns: 1fr; gap: 1.25rem; }
@@ -1022,17 +1105,6 @@ p {
   .update-links { padding-top: 0; }
   .cta-contact { flex-direction: column; gap: 0.4rem; }
   .cta-contact span { display: none; }
-}
-
-@media (max-width: 480px) {
-  .global-nav-links {
-    gap: 0;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-  }
-  .global-nav-links::-webkit-scrollbar { display: none; }
-  .global-nav-link { padding: 0 0.55rem; font-size: 0.58rem; white-space: nowrap; }
 }
 
 /* ─── Subpages (About + Products) ─────────────────── */
