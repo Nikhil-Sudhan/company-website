@@ -182,3 +182,71 @@
 
 })();
 
+(function () {
+
+  if (window.matchMedia("(pointer: coarse)").matches) return;
+
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const ease = 0.12;
+
+  let current = window.scrollY;
+
+  let target = window.scrollY;
+
+  let ticking = false;
+
+  function maxScroll() {
+
+    return document.documentElement.scrollHeight - window.innerHeight;
+
+  }
+
+  function raf() {
+
+    current += (target - current) * ease;
+
+    if (Math.abs(target - current) < 0.5) {
+
+      current = target;
+
+      window.scrollTo({ top: current, left: 0, behavior: "instant" });
+
+      ticking = false;
+
+      return;
+
+    }
+
+    window.scrollTo({ top: current, left: 0, behavior: "instant" });
+
+    requestAnimationFrame(raf);
+
+  }
+
+  window.addEventListener("wheel", function (e) {
+
+    if (!ticking) {
+
+      current = window.scrollY;
+
+      target = current;
+
+    }
+
+    target = Math.max(0, Math.min(maxScroll(), target + e.deltaY));
+
+    if (!ticking) {
+
+      ticking = true;
+
+      requestAnimationFrame(raf);
+
+    }
+
+    e.preventDefault();
+
+  }, { passive: false });
+
+})();
+
