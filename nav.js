@@ -154,7 +154,7 @@
 
       const target = href.replace(/^[^#]*#/, "");
 
-      const isExternal = href.includes(".html");
+      const isExternal = !href.startsWith("#");
 
       link.classList.toggle("is-active", !isExternal && target === current);
 
