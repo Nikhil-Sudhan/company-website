@@ -336,6 +336,211 @@
     color: var(--text-muted);
   }
   
+  /* ─── Capabilities card grid (doc-landing style) ── */
+  .pcap-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
+  }
+  .pcap-media {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 360 / 280;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.02);
+    text-decoration: none;
+    margin-bottom: 1.1rem;
+    transition: border-color 0.45s var(--ease-out);
+  }
+  .pcap-card:hover .pcap-media { border-color: var(--border-strong); }
+  .pcap-media span {
+    font-family: var(--font-accent);
+    font-size: 0.62rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+  }
+  .pcap-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.3rem, 2.2vw, 1.7rem);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    line-height: 1.05;
+    margin-bottom: 0.5rem;
+  }
+  .pcap-title a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .pcap-title a:hover { color: var(--accent); }
+  .pcap-subtitle {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--text-dim);
+    margin-bottom: 1rem;
+  }
+  .pcap-links {
+    border-top: 1px solid var(--border);
+  }
+  .pcap-links a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--border);
+    font-family: var(--font-accent);
+    font-size: 0.66rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .pcap-links a span { color: var(--text-dim); transition: color 0.2s, transform 0.2s; }
+  .pcap-links a:hover { color: #fff; }
+  .pcap-links a:hover span { color: var(--accent); transform: translateX(3px); }
+
+  /* ─── Capability sub-pages (doc layout) ─────────── */
+  .pdoc-breadcrumb {
+    font-family: var(--font-accent);
+    font-size: 0.58rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    margin-bottom: 0.85rem;
+  }
+  .pdoc-breadcrumb a {
+    color: var(--text-dim);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .pdoc-breadcrumb a:hover { color: #fff; }
+  .pdoc-breadcrumb span { margin: 0 0.4rem; }
+
+  .pdoc-hero {
+    padding: calc(var(--space-section) + 3.25rem) var(--space-inline) 2.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .pdoc-hero-inner, .pdoc-body-inner {
+    max-width: 52rem;
+    margin: 0 auto;
+  }
+  .pdoc-tagline {
+    font-family: var(--font-accent);
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1.25rem;
+  }
+  .pdoc-hero-inner .subpage-lead { max-width: 42rem; }
+
+  .pdoc-body {
+    background: var(--bg-raised);
+    padding: 2.5rem var(--space-inline) var(--space-section);
+  }
+  .pdoc-section { padding-top: 1.25rem; }
+  .pdoc-section h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.35rem, 2.8vw, 2rem);
+    font-weight: 400;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    line-height: 0.95;
+    margin: 2rem 0 1rem;
+    scroll-margin-top: 4.5rem;
+  }
+  .pdoc-section p {
+    font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+    line-height: 1.75;
+    color: var(--text-muted);
+    max-width: 42rem;
+    margin-bottom: 0.85rem;
+  }
+  .pdoc-section p a {
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .pdoc-section ul {
+    list-style: none;
+    max-width: 42rem;
+    margin: 0.25rem 0 0.85rem;
+  }
+  .pdoc-section ul li {
+    font-size: clamp(0.92rem, 1.05vw, 1rem);
+    line-height: 1.7;
+    color: var(--text-muted);
+    padding: 0.75rem 0 0.75rem 1rem;
+    border-left: 2px solid var(--border);
+  }
+  .pdoc-section ul li strong {
+    display: block;
+    font-family: var(--font-accent);
+    font-size: 0.78rem;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: 0.25rem;
+  }
+  .pdoc-crosslink {
+    font-family: var(--font-accent);
+    font-size: 0.66rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-top: 1.5rem;
+  }
+
+  .pdoc-media {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    aspect-ratio: 16 / 7;
+    border: 1px dashed var(--border-strong);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.02);
+    margin: 1.75rem 0;
+  }
+  .pdoc-media span {
+    font-family: var(--font-accent);
+    font-size: 0.62rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+  }
+
+  .pdoc-cta {
+    border-top: 1px solid var(--border);
+    background: var(--bg);
+    padding: var(--space-section) var(--space-inline);
+    text-align: center;
+  }
+  .pdoc-cta h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 4vw, 3rem);
+    font-weight: 400;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    line-height: 0.95;
+    margin-bottom: 1.75rem;
+  }
+
+  @media (max-width: 900px) {
+    .pcap-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    .pdoc-hero { padding: calc(3.25rem + 2.5rem) 1.5rem 2rem; }
+    .pdoc-body { padding: 2rem 1.5rem 3rem; }
+  }
+
   .product-arch-summary {
     font-size: clamp(0.95rem, 1.1vw, 1.05rem);
     line-height: 1.75;

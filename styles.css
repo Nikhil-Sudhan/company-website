@@ -865,6 +865,7 @@ p {
 }
 
 .cta-btn {
+  display: inline-block;
   padding: 0.75rem 2rem;
   border: 1px solid var(--border-strong);
   background: transparent;

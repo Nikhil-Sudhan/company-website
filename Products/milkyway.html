@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Milkyway | Pluto</title>
+  <link rel="icon" type="image/png" href="../Public/logo.png" />
+  <link rel="shortcut icon" href="../Public/logo.png" />
+  <link rel="apple-touch-icon" href="../Public/logo.png" />
+  <link rel="stylesheet" href="https://use.typekit.net/mfg1buh.css">
+  <link rel="stylesheet" href="../styles.css">
+
+  <!-- Product-specific CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="product">
+
+  <header class="global-nav" id="global-nav">
+    <a href="/" class="global-nav-logo">
+      <img src="../Public/logo.png" alt="The Loft Lab" id="nav-logo-img"
+           data-logo-dark="../Public/logo.png" data-logo-light="../Public/greyscale.png" />
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="global-nav-links">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+    <nav class="global-nav-links" id="global-nav-links" aria-label="Main">
+      <a href="/" class="global-nav-link">Home</a>
+      <a href="../systems" class="global-nav-link is-active">Systems</a>
+      <a href="../capabilities" class="global-nav-link">Capabilities</a>
+      <a href="../update" class="global-nav-link">Updates</a>
+      <a href="../about" class="global-nav-link">Company</a>
+      <a href="../contact" class="global-nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="subpage">
+    <section class="pdoc-hero">
+      <div class="pdoc-hero-inner">
+        <p class="pdoc-breadcrumb"><a href="pluto.html">Pluto</a><span>/</span>Milkyway</p>
+        <h1 class="subpage-title">Milkyway</h1>
+        <p class="pdoc-tagline">The orchestration layer of PLUTO.</p>
+        <p class="subpage-lead">PLUTO already flies missions from plain language. Milkyway is what makes the platform understand them. It is an intelligence layer across the whole fleet that watches everything the operation produces (telemetry, detections, swarm state), reasons over it, and proposes what a human should consider next. It can want anything. It can do nothing without you.</p>
+      </div>
+    </section>
+
+    <section class="pdoc-body">
+      <div class="pdoc-body-inner">
+        <div class="pdoc-media"><span>Image is rendering</span></div>
+
+        <div class="pdoc-section" id="world-graph">
+          <h2>The World Graph</h2>
+          <p>Every drone, mission, waypoint, detection, sensor, and area of interest in your operation lives as a node in a live graph we call the World Graph. The relationships between them (which drone flew which corridor, which camera saw which object, which mission covered which field) are the edges.</p>
+          <p>The graph is always <em>now</em>: PLUTO's event backbone streams the fleet's state into it continuously, so it behaves as a live digital twin of the operation. And it is always <em>history</em>: every state change is preserved, so last month's flights are as queryable as the one in the air right now.</p>
+          <p>This is what grounds Milkyway's reasoning. Before proposing a survey, the mission planner can ask what previous flights over that terrain actually found. Before flagging an anomaly, the system can compare against every similar moment the fleet has ever recorded. Shared memory is what turns a fleet of aircraft into a single operation.</p>
+          <div class="pdoc-media"><span>Image is rendering</span></div>
+        </div>
+
+        <div class="pdoc-section" id="orchestrator">
+          <h2>The Model Orchestrator</h2>
+          <p>On top of the World Graph runs a supervisor whose only job is judgment: what deserves attention, which specialist should reason about it, and whether the result is worth a human's time.</p>
+          <p>Under it sit specialist agents, each scoped to one slice of the operation:</p>
+          <ul>
+            <li><strong>Mission Planner</strong> Turns operator intent into mission structure, grounded in what the graph already knows about the terrain and past flights.</li>
+            <li><strong>Telemetry Reasoner</strong> Sleeps until a deterministic prefilter flags an anomaly, then reasons over full graph context: a battery burning faster than modeled, a margin that collapses four waypoints ahead.</li>
+            <li><strong>Swarm Policy</strong> Sits above PLUTO's deterministic deconfliction engine and may only suggest role changes the engine certifies as safe. The math stays math.</li>
+            <li><strong>Perception Supervisor</strong> Owns every camera stream. Edge detectors run at full rate on the aircraft; only the frames worth deeper thought reach richer models; sightings of the same object from multiple cameras are fused into a single fact in the graph.</li>
+          </ul>
+          <p>Deterministic systems handle the fast, repetitive work. Models are reserved for judgment. That is the latency budget, the cost budget, and the safety story, all one design decision.</p>
+          <div class="pdoc-media"><span>Image is rendering</span></div>
+        </div>
+
+        <div class="pdoc-section" id="proposal-gate">
+          <h2>The Proposal Gate</h2>
+          <p>No agent in Milkyway holds a connection to an aircraft. Structurally, agents have read access to the World Graph and exactly one write path: a <strong>Proposal</strong>.</p>
+          <p>Every proposal carries the agent's reasoning and the graph facts it reasoned from. It then passes through a deterministic validator, a 3D rehearsal the operator watches, and a human approve/deny gate. The aircraft's onboard system re-validates everything on receipt and contains no AI in its control path.</p>
+          <p>This is not a policy written into a prompt. It is enforced at the permission layer and in a single endpoint write gate. Milkyway grows smarter with every flight, and its authority never grows at all.</p>
+          <p class="pdoc-crosslink"><a href="security.html">Read more in Security &amp; Governance →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="pdoc-cta">
+      <h2>See PLUTO in the field.</h2>
+      <a href="../contact" class="cta-btn">Request a Demo</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-top">
+      <div class="site-footer-brand">
+        <img src="../Public/logo.png" alt="The Loft Lab" class="site-footer-logo" />
+        <p class="site-footer-desc">Software defined autonomy for the next battlefield.</p>
+        <span class="site-footer-status">Currently In Development</span>
+      </div>
+      <nav class="site-footer-nav" aria-label="Footer navigation">
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Company</h4>
+          <ul>
+            <li><a href="../about">About</a></li>
+            <li><a href="../capabilities">Capabilities</a></li>
+            <li><a href="../update">Updates</a></li>
+            <li><a href="../contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Systems</h4>
+          <ul>
+            <li><a href="../systems">All Systems</a></li>
+            <li><a href="pluto.html">Pluto</a></li>
+            <li><a href="sova.html">Sova</a></li>
+          </ul>
+        </div>
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Connect</h4>
+          <ul>
+            <li><a href="mailto:contact@theloftlab.in">Email</a></li>
+            <li><a href="https://www.linkedin.com/company/theloftlab">LinkedIn</a></li>
+            <li><a href="https://x.com/the_loft_lab">X / Twitter</a></li>
+            <li><a href="https://www.instagram.com/the_loft_lab_/">Instagram</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="site-footer-bottom">
+      <span>© 2026 The Loft Lab</span>
+      <span>Aerospace &amp; Defense</span>
+      <span>All rights reserved</span>
+    </div>
+  </footer>
+
+  <script src="../nav.js"></script>
+  <script src="../motion.js"></script>
+</body>
+</html>

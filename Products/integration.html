@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Connectivity &amp; Integration | Pluto</title>
+  <link rel="icon" type="image/png" href="../Public/logo.png" />
+  <link rel="shortcut icon" href="../Public/logo.png" />
+  <link rel="apple-touch-icon" href="../Public/logo.png" />
+  <link rel="stylesheet" href="https://use.typekit.net/mfg1buh.css">
+  <link rel="stylesheet" href="../styles.css">
+
+  <!-- Product-specific CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="product">
+
+  <header class="global-nav" id="global-nav">
+    <a href="/" class="global-nav-logo">
+      <img src="../Public/logo.png" alt="The Loft Lab" id="nav-logo-img"
+           data-logo-dark="../Public/logo.png" data-logo-light="../Public/greyscale.png" />
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="global-nav-links">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+    <nav class="global-nav-links" id="global-nav-links" aria-label="Main">
+      <a href="/" class="global-nav-link">Home</a>
+      <a href="../systems" class="global-nav-link is-active">Systems</a>
+      <a href="../capabilities" class="global-nav-link">Capabilities</a>
+      <a href="../update" class="global-nav-link">Updates</a>
+      <a href="../about" class="global-nav-link">Company</a>
+      <a href="../contact" class="global-nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="subpage">
+    <section class="pdoc-hero">
+      <div class="pdoc-hero-inner">
+        <p class="pdoc-breadcrumb"><a href="pluto.html">Pluto</a><span>/</span>Data Connectivity &amp; Integration</p>
+        <h1 class="subpage-title">Data Connectivity &amp; Integration</h1>
+        <p class="pdoc-tagline">The PLUTO SDK. Any sensor, any payload, one backbone.</p>
+        <p class="subpage-lead">PLUTO is platform agnostic by design. It is built to drop into your airframe, speak to your payloads, and unify everything they produce into one operational picture, without your team writing integration code for months.</p>
+      </div>
+    </section>
+
+    <section class="pdoc-body">
+      <div class="pdoc-body-inner">
+        <div class="pdoc-media"><span>Image is rendering</span></div>
+
+        <div class="pdoc-section" id="sdk">
+          <h2>The SDK &amp; Plugin Model</h2>
+          <p>Hardware diversity is the reality of drone operations: different airframes, cameras, radios, and sensors across a single fleet. The PLUTO SDK treats every piece of hardware as a plugin. Mount a new sensor and the platform detects it, loads the matching plugin, and configures it. No code changes to the core system, no firmware forks per airframe.</p>
+          <p>For OEMs, this is the buy versus build answer: your engineers keep building airframes and payloads; PLUTO handles the software layer that makes them intelligent. Integration is measured in days, not quarters.</p>
+          <div class="pdoc-media"><span>Image is rendering</span></div>
+        </div>
+
+        <div class="pdoc-section" id="backbone">
+          <h2>The Event Backbone</h2>
+          <p>Everything a fleet produces (telemetry, detections, swarm state, sensor readings) flows through a single high throughput event backbone. One mission can fan out to a full swarm; every aircraft's state streams back into one place.</p>
+          <p>The backbone is what feeds the World Graph its living picture of the operation, and what lets ground side analytics, replay, and debriefing work from a complete, ordered record of every mission. One stream in, one truth out.</p>
+          <div class="pdoc-media"><span>Image is rendering</span></div>
+        </div>
+
+        <div class="pdoc-section" id="hotplug">
+          <h2>Hotplug: From New Sensors to New Intelligence</h2>
+          <p>Integration in PLUTO doesn't stop at drivers. When a new <em>kind</em> of data appears on the backbone, say a newly mounted RF module begins streaming spectrum data, Milkyway fingerprints the unfamiliar schema, classifies what it is, and proposes the right reasoning specialist to handle it, complete with triggers and budgets. One approval, and the fleet has a new analytical capability matched to its new sense.</p>
+          <p>New hardware grows the fleet a new sense. The platform grows it a new mind to match.</p>
+          <p class="pdoc-crosslink"><a href="milkyway.html">See how this is governed in Milkyway →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="pdoc-cta">
+      <h2>See PLUTO in the field.</h2>
+      <a href="../contact" class="cta-btn">Request a Demo</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-top">
+      <div class="site-footer-brand">
+        <img src="../Public/logo.png" alt="The Loft Lab" class="site-footer-logo" />
+        <p class="site-footer-desc">Software defined autonomy for the next battlefield.</p>
+        <span class="site-footer-status">Currently In Development</span>
+      </div>
+      <nav class="site-footer-nav" aria-label="Footer navigation">
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Company</h4>
+          <ul>
+            <li><a href="../about">About</a></li>
+            <li><a href="../capabilities">Capabilities</a></li>
+            <li><a href="../update">Updates</a></li>
+            <li><a href="../contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Systems</h4>
+          <ul>
+            <li><a href="../systems">All Systems</a></li>
+            <li><a href="pluto.html">Pluto</a></li>
+            <li><a href="sova.html">Sova</a></li>
+          </ul>
+        </div>
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Connect</h4>
+          <ul>
+            <li><a href="mailto:contact@theloftlab.in">Email</a></li>
+            <li><a href="https://www.linkedin.com/company/theloftlab">LinkedIn</a></li>
+            <li><a href="https://x.com/the_loft_lab">X / Twitter</a></li>
+            <li><a href="https://www.instagram.com/the_loft_lab_/">Instagram</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="site-footer-bottom">
+      <span>© 2026 The Loft Lab</span>
+      <span>Aerospace &amp; Defense</span>
+      <span>All rights reserved</span>
+    </div>
+  </footer>
+
+  <script src="../nav.js"></script>
+  <script src="../motion.js"></script>
+</body>
+</html>

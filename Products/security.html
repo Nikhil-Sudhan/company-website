@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Security &amp; Governance | Pluto</title>
+  <link rel="icon" type="image/png" href="../Public/logo.png" />
+  <link rel="shortcut icon" href="../Public/logo.png" />
+  <link rel="apple-touch-icon" href="../Public/logo.png" />
+  <link rel="stylesheet" href="https://use.typekit.net/mfg1buh.css">
+  <link rel="stylesheet" href="../styles.css">
+
+  <!-- Product-specific CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="product">
+
+  <header class="global-nav" id="global-nav">
+    <a href="/" class="global-nav-logo">
+      <img src="../Public/logo.png" alt="The Loft Lab" id="nav-logo-img"
+           data-logo-dark="../Public/logo.png" data-logo-light="../Public/greyscale.png" />
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="global-nav-links">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+    <nav class="global-nav-links" id="global-nav-links" aria-label="Main">
+      <a href="/" class="global-nav-link">Home</a>
+      <a href="../systems" class="global-nav-link is-active">Systems</a>
+      <a href="../capabilities" class="global-nav-link">Capabilities</a>
+      <a href="../update" class="global-nav-link">Updates</a>
+      <a href="../about" class="global-nav-link">Company</a>
+      <a href="../contact" class="global-nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="subpage">
+    <section class="pdoc-hero">
+      <div class="pdoc-hero-inner">
+        <p class="pdoc-breadcrumb"><a href="pluto.html">Pluto</a><span>/</span>Security &amp; Governance</p>
+        <h1 class="subpage-title">Security &amp; Governance</h1>
+        <p class="pdoc-tagline">Human authority, enforced by architecture, not policy.</p>
+        <p class="subpage-lead">Every conversation about AI in defense begins with the same question: who is in control? PLUTO's answer is structural. Human authority is not a guideline the AI is asked to follow. It is a property of the system's architecture that the AI cannot route around.</p>
+      </div>
+    </section>
+
+    <section class="pdoc-body">
+      <div class="pdoc-body-inner">
+        <div class="pdoc-media"><span>Image is rendering</span></div>
+
+        <div class="pdoc-section" id="write-path">
+          <h2>The One Write Path</h2>
+          <p>Intelligence in PLUTO reads far more than it writes. Agents can traverse the entire World Graph, full context, full history, but they hold no connection to any aircraft and possess exactly one way to affect the world: submitting a Proposal for human review.</p>
+          <p>This constraint is enforced at the database permission layer and through a single endpoint write gate. There is no second path to discover, no privilege to escalate. Even mounting a new AI specialist onto the platform is itself a proposal a human approves.</p>
+        </div>
+
+        <div class="pdoc-section" id="validation">
+          <h2>Validation &amp; Rehearsal</h2>
+          <p>Before any proposal reaches an operator's approve button, it passes a deterministic validator, the same rule engine that has guarded PLUTO's missions from day one, and a 3D rehearsal the operator watches, so what is being approved is seen, not imagined.</p>
+          <p>Approval is not the last line of defense either. The aircraft's onboard system independently re-validates every command it receives, and contains zero AI in its control path. A model can be wrong; the cage around it is arithmetic.</p>
+          <p>We test this adversarially, including prompt injection attempts through the perception pipeline itself. Structured outputs and a suggestion only write path mean a hostile input can, at worst, produce a proposal a human reads and denies.</p>
+          <div class="pdoc-media"><span>Image is rendering</span></div>
+        </div>
+
+        <div class="pdoc-section" id="audit">
+          <h2>Audit &amp; Data Sovereignty</h2>
+          <p>Every proposal, every validator decision, every operator approval or denial, and every mission debrief is preserved. The result is a complete, replayable account of what the system suggested, why, and what the human decided, the audit trail defense procurement actually asks for.</p>
+          <p>Your operational data stays yours. PLUTO's architecture keeps mission critical reasoning and records within your deployment, and the platform is built by an Indian team, in India, for the requirements of Indian operators.</p>
+          <p class="pdoc-crosslink"><a href="milkyway.html">Explore the intelligence this governs in Milkyway →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="pdoc-cta">
+      <h2>See PLUTO in the field.</h2>
+      <a href="../contact" class="cta-btn">Request a Demo</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-top">
+      <div class="site-footer-brand">
+        <img src="../Public/logo.png" alt="The Loft Lab" class="site-footer-logo" />
+        <p class="site-footer-desc">Software defined autonomy for the next battlefield.</p>
+        <span class="site-footer-status">Currently In Development</span>
+      </div>
+      <nav class="site-footer-nav" aria-label="Footer navigation">
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Company</h4>
+          <ul>
+            <li><a href="../about">About</a></li>
+            <li><a href="../capabilities">Capabilities</a></li>
+            <li><a href="../update">Updates</a></li>
+            <li><a href="../contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Systems</h4>
+          <ul>
+            <li><a href="../systems">All Systems</a></li>
+            <li><a href="pluto.html">Pluto</a></li>
+            <li><a href="sova.html">Sova</a></li>
+          </ul>
+        </div>
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Connect</h4>
+          <ul>
+            <li><a href="mailto:contact@theloftlab.in">Email</a></li>
+            <li><a href="https://www.linkedin.com/company/theloftlab">LinkedIn</a></li>
+            <li><a href="https://x.com/the_loft_lab">X / Twitter</a></li>
+            <li><a href="https://www.instagram.com/the_loft_lab_/">Instagram</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="site-footer-bottom">
+      <span>© 2026 The Loft Lab</span>
+      <span>Aerospace &amp; Defense</span>
+      <span>All rights reserved</span>
+    </div>
+  </footer>
+
+  <script src="../nav.js"></script>
+  <script src="../motion.js"></script>
+</body>
+</html>
