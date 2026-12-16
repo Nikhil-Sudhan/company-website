@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grimlock</title>
+  <link rel="icon" type="image/png" href="../Public/logo.png" />
+  <link rel="shortcut icon" href="../Public/logo.png" />
+  <link rel="apple-touch-icon" href="../Public/logo.png" />
+  <link rel="stylesheet" href="https://use.typekit.net/mfg1buh.css">
+  <link rel="stylesheet" href="../styles.css">
+
+  <!-- Product-specific CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="product">
+
+  <header class="global-nav" id="global-nav">
+    <a href="/" class="global-nav-logo">
+      <img src="../Public/logo.png" alt="The Loft Lab" id="nav-logo-img"
+           data-logo-dark="../Public/logo.png" data-logo-light="../Public/greyscale.png" />
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="global-nav-links">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+    <nav class="global-nav-links" id="global-nav-links" aria-label="Main">
+      <a href="/" class="global-nav-link">Home</a>
+      <a href="../systems" class="global-nav-link is-active">Systems</a>
+      <a href="../capabilities" class="global-nav-link">Capabilities</a>
+      <a href="../update" class="global-nav-link">Updates</a>
+      <a href="../about" class="global-nav-link">Company</a>
+      <a href="../contact" class="global-nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="subpage product-page">
+    <section class="product-page-hero">
+      <img src="Media/grimlock-hero.jpg" alt="" class="product-hero-media" />
+      <div class="product-hero-overlay" aria-hidden="true"></div>
+      <div class="product-hero-content">
+        <h1 class="subpage-title">Grimlock</h1>
+        <p class="product-page-subtitle">GPS-Free Drone Navigation</p>
+        <div class="product-hero-meta">
+          <div class="product-hero-meta-right">
+            <p class="product-page-stage"><span>Stage</span> Pre-Orders Opening Soon</p>
+            <span class="product-page-badge">[Hardware]</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-detail">
+      <div class="product-detail-inner">
+        <div class="product-page-desc">
+          <p>A sub-100 g module that takes over when GPS is jammed or lost. The drone keeps its position and keeps flying.</p>
+        </div>
+
+        <h2 class="product-section-title">How It Works</h2>
+        <div class="product-cards">
+          <article class="product-card-block"><span class="product-card-num">01</span><h3>See</h3><p>Downward camera tracks the ground.</p></article>
+          <article class="product-card-block"><span class="product-card-num">02</span><h3>Measure</h3><p>Laser rangefinder gives true height.</p></article>
+          <article class="product-card-block"><span class="product-card-num">03</span><h3>Sense</h3><p>Inertial sensor tracks every move.</p></article>
+          <article class="product-card-block"><span class="product-card-num">04</span><h3>Fuse</h3><p>Onboard computer builds a live position.</p></article>
+          <article class="product-card-block"><span class="product-card-num">05</span><h3>Fly</h3><p>Sent to the flight controller over MAVLink.</p></article>
+        </div>
+
+        <header class="product-tech-header">
+          <h2 class="product-section-title">Specifications</h2>
+        </header>
+
+        <dl class="product-metrics">
+          <div><dt>120–150 m</dt><dd>Altitude</dd></div>
+          <div><dt>&lt; 100 g</dt><dd>Weight</dd></div>
+          <div><dt>5 V</dt><dd>Input</dd></div>
+        </dl>
+
+        <dl class="product-specs-grid">
+          <div><dt>Protocol</dt><dd>MAVLink</dd></div>
+          <div><dt>Compatibility</dt><dd>Any MAVLink flight controller</dd></div>
+          <div><dt>Connector</dt><dd>10-pin port</dd></div>
+          <div><dt>Mounting</dt><dd>Strap mount</dd></div>
+          <div><dt>Logging</dt><dd>microSD</dd></div>
+          <div><dt>Sensors</dt><dd>Camera · Laser · 6-axis IMU</dd></div>
+        </dl>
+
+        <h2 class="product-section-title">Versions</h2>
+        <dl class="product-specs-grid">
+          <div><dt>Grimlock Day</dt><dd>Daylight navigation</dd></div>
+          <div><dt>Grimlock Day + Night</dt><dd>Adds thermal camera for full darkness</dd></div>
+        </dl>
+
+        <p class="product-arch-summary"><strong>Pre-orders opening soon.</strong></p>
+      </div>
+    </section>
+
+    <nav class="product-sequence" aria-label="Product navigation">
+      <span class="product-sequence-label">Systems</span>
+      <div class="product-sequence-links">
+        <span class="product-sequence-current">01 Grimlock</span>
+        <a href="sova">02 Sova →</a>
+      </div>
+      <div class="subpage-actions product-sequence-actions">
+        <a href="../contact" class="cta-btn">Join the Waitlist</a>
+        <a href="../systems" class="subpage-back">← All Systems</a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-top">
+      <div class="site-footer-brand">
+        <img src="../Public/logo.png" alt="The Loft Lab" class="site-footer-logo" />
+        <p class="site-footer-desc">Software defined autonomy for the next battlefield.</p>
+        <span class="site-footer-status">Currently In Development</span>
+      </div>
+      <nav class="site-footer-nav" aria-label="Footer navigation">
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Company</h4>
+          <ul>
+            <li><a href="../about">About</a></li>
+            <li><a href="../capabilities">Capabilities</a></li>
+            <li><a href="../update">Updates</a></li>
+            <li><a href="../contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Systems</h4>
+          <ul>
+            <li><a href="../systems">All Systems</a></li>
+            <li><a href="grimlock">Grimlock</a></li>
+            <li><a href="sova">Sova</a></li>
+          </ul>
+        </div>
+        <div class="site-footer-col">
+          <h4 class="site-footer-col-title">Connect</h4>
+          <ul>
+            <li><a href="mailto:contact@theloftlab.in">Email</a></li>
+            <li><a href="https://www.linkedin.com/company/theloftlab">LinkedIn</a></li>
+            <li><a href="https://x.com/the_loft_lab">X / Twitter</a></li>
+            <li><a href="https://www.instagram.com/the_loft_lab_/">Instagram</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="site-footer-bottom">
+      <span>© 2026 The Loft Lab</span>
+      <span>Aerospace &amp; Defense</span>
+      <span>All rights reserved</span>
+    </div>
+  </footer>
+
+  <script src="../nav.js"></script>
+  <script src="../motion.js"></script>
+</body>
+</html>
